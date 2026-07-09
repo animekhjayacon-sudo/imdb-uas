@@ -1,0 +1,109 @@
+imdb_title_id,original_title,release_year,genre,duration,country,content_rating,director,income,votes,score
+TT0111161,The Shawshank Redemption,1995,Drama,142,USA,R,Frank Darabont,28815245.0,22788450,9.3
+TT0068646,The Godfather,1972,"Crime, Drama",175,USA,R,Francis Ford Coppola,246120974.0,15726740,9.2
+TT0468569,The Dark Knight,2008,"Action, Crime, Drama",152,USA,PG,Christopher Nolan,1005455211.0,22416150,9.0
+TT0071562,The Godfather: Part II,1975,"Crime, Drama",220,USA,R,Francis Ford Coppola,408035783.0,10987140,9.0
+TT0110912,Pulp Fiction,1994,"Crime, Drama",129,USA,R,Quentin Tarantino,222831817.0,17801470,8.9
+TT0167260,The Lord of the Rings: The Return of the King,1989,"Action, Adventure, Drama",201,New Zealand,PG,Peter Jackson,1142271098.0,16042800,8.9
+TT0108052,Schindler's List,1994,"Biography, Drama, History",129,USA,R,Steven Spielberg,322287794.0,11832480,8.9
+TT0050083,12 Angry Men,1957,"Crime, Drama",96,USA,Unrated,Sidney Lumet,576.0,6684730,8.9
+TT1375666,Inception,2010,"Action, Adventure, Sci-Fi",148,USA,PG,Christopher Nolan,869784991.0,20028160,8.0
+TT0137523,Fight Club,1989,Drama,129,United Kingdom,R,David Fincher,101218804.0,18074400,8.8
+TT0109830,Forrest Gump,1994,"Drama, Romance",142,USA,PG,Robert Zemeckis,678229452.0,17554900,8.0
+TT0120737,The Lord of the Rings: The Fellowship of the Ring,2002,"Action, Adventure, Drama",129,New Zealand,PG,Peter Jackson,887934303.0,16199200,8.8
+TT0060196,"Il buono, il brutto, il cattivo",1966,Western,161,Italy,Approved,Sergio Leone,25252481.0,6724990,8.8
+TT0133093,The Matrix,1999,"Action, Sci-Fi",129,USA,R,Lana Wachowski,465718588.0,16323150,8.7
+TT0133093,The Matrix,1999,"Action, Sci-Fi",129,USA,R,Lilly Wachowski,465718588.0,16323150,8.7
+TT0167261,The Lord of the Rings: The Two Towers,1989,"Action, Adventure, Drama",179,New Zealand,PG,Peter Jackson,951227416.0,14497780,8.7
+TT0080684,Star Wars: Episode V - The Empire Strikes Back,1980,"Action, Adventure, Fantasy",129,USA,PG,Irvin Kershner,549265501.0,11320730,8.7
+TT0099685,Goodfellas,1990,"Biography, Crime, Drama",146,USA,R,Martin Scorsese,46879633.0,9915050,8.7
+TT0073486,One Flew Over the Cuckoo's Nest,1976,Drama,129,USA,R,Milos Forman,108997629.0,8910710,8.7
+TT0816692,Interstellar,2014,"Adventure, Drama, Sci-Fi",169,USA,PG,Christopher Nolan,696742056.0,14492560,8.6
+TT0114369,Se7en,1995,"Crime, Drama, Mystery",127,USA,R,David Fincher,327333559.0,14020150,8.6
+TT0102926,The Silence of the Lambs,1991,"Crime, Drama, Thriller",118,USA,R,Jonathan Demme,272753884.0,12341340,8.6
+TT0076759,Star Wars,1977,"Action, Adventure, Fantasy",121,USA,PG,George Lucas,775768912.0,12041070,8.6
+TT0120815,Saving Private Ryan,1998,"Drama, War",169,USA,R,Steven Spielberg,482349603.0,12038250,8.6
+TT0120689,The Green Mile,2000,"Crime, Drama, Fantasy",189,USA,R,Frank Darabont,286801374.0,11123360,8.6
+TT0317248,Cidade de Deus,2003,"Crime, Drama",130,Brazil,R,Fernando Meirelles,30680793.0,6858560,8.6
+TT0317248,Cidade de Deus,2003,"Crime, Drama",130,Brazil,R,Kátia Lund,30680793.0,6858560,8.6
+TT0245429,Sen to Chihiro no kamikakushi,2003,"Animation, Adventure, Family",125,Japan,PG,Hayao Miyazaki,355467056.0,6266930,8.6
+TT0118799,La vita B9 bella,1997,"Comedy, Drama, Romance",116,Italy,R,Roberto Benigni,230098753.0,6056480,8.6
+TT6751668,Gisaengchung,2019,"Comedy, Drama, Thriller",132,Korea,R,Bong Joon Ho,257604912.0,4709310,8.6
+TT0038650,It's a Wonderful Life,1948,"Drama, Family, Fantasy",130,USA,PG,Frank Capra,6130720.0,3883100,8.6
+TT0047478,Shichinin no samurai,1955,"Action, Adventure, Drama",207,Japan,Unrated,Akira Kurosawa,322773.0,3079580,8.6
+TT0172495,Gladiator,2000,"Action, Adventure, Drama",155,USA,R,Ridley Scott,465361176.0,13081930,8.5
+TT0407887,The Departed,2006,"Crime, Drama, Thriller",151,USA,R,Martin Scorsese,291465034.0,11597030,8.5
+TT0482571,The Prestige,2006,"Drama, Mystery, Sci-Fi",130,United Kingdom,PG,Christopher Nolan,109676311.0,11557230,8.5
+TT0088763,Back to the Future,1985,"Adventure, Comedy, Sci-Fi",116,USA,PG,Robert Zemeckis,388774684.0,10273300,8.5
+TT0120586,American History X,1999,Drama,119,USA,R,Tony Kaye,23875127.0,10142180,8.5
+TT0110413,LÃ©on,1995,"Action, Crime, Drama",110,France,R,Luc Besson,19552639.0,10075980,8.5
+TT0103064,Terminator 2: Judgment Day,1991,"Action, Sci-Fi",137,USA,R,James Cameron,520884847.0,9749700,8.4
+TT0114814,The Usual Suspects,1995,"Crime, Mystery, Thriller",106,USA,R,Bryan Singer,23341568.0,9689470,8.4
+TT0110357,The Lion King,1994,"Animation, Adventure, Drama",88,USA,G,Roger Allers,968511805.0,9172480,8.4
+TT0110357,The Lion King,1994,"Animation, Adventure, Drama",88,USA,G,Rob Minkoff,968511805.0,9172480,8.4
+TT7286456,Joker,2019,"Crime, Drama, Thriller",122,USA,R,Todd Phillips,1074251311.0,8550970,8.4
+TT1675434,Intouchables,2012,"Biography, Comedy, Drama",112,France,R,Olivier Nakache,426588510.0,7366910,8.4
+TT1675434,Intouchables,2012,"Biography, Comedy, Drama",112,France,R,Éric Toledano,426588510.0,7366910,8.4
+TT0253474,The Pianist,2002,"Biography, Drama, Music",150,United Kingdom,R,Roman Polanski,120072577.0,7079420,8.4
+TT2582802,Whiplash,2015,"Drama, Music",106,USA,R,Damien Chazelle,48983260.0,6907320,8.4
+TT0054215,Psycho,1960,"Horror, Mystery, Thriller",109,USA,R,Alfred Hitchcock,32008644.0,5867650,8.3
+TT0034583,Casablanca,1989,"Drama, Romance, War",102,USA,PG,Michael Curtiz,4374761.0,5099530,8.3
+TT0064116,C'era una volta il West,1968,Western,165,Italy,PG,Sergio Leone,112911.0,2952200,8.3
+TT0095327,Hotaru no haka,2015,"Animation, Drama, War",89,Japan,R,Isao Takahata,516962.0,2254380,8.3
+TT0095765,Nuovo Cinema Paradiso,1988,Drama,155,Italy,R,Giuseppe Tornatore,13826605.0,2230500,8.3
+TT0027977,Modern Times,1937,"Comedy, Drama, Family",87,USA,G,Charles Chaplin,457688.0,2112500,8.3
+TT1345836,The Dark Knight Rises,2012,"Action, Adventure",164,United Kingdom,PG,Christopher Nolan,1081133191.0,14805820,8.3
+TT1853728,Django Unchained,2013,"Drama, Western",165,USA,R,Quentin Tarantino,425368238.0,13178560,8.3
+TT0209144,Memento,2001,"Mystery, Thriller",113,USA,R,Christopher Nolan,39970386.0,10988790,8.2
+TT0910970,WALLÂ·E,2008,"Animation, Adventure, Family",98,USA,G,Andrew Stanton,521311860.0,9747340,8.2
+TT0081505,The Shining,1980,"Drama, Horror",146,United Kingdom,R,Stanley Kubrick,46520613.0,8694800,8.2
+TT0082971,Raiders of the Lost Ark,1981,"Action, Adventure",115,USA,PG,Steven Spielberg,390133212.0,8655100,8.2
+TT4154756,Avengers: Infinity War,2018,"Action, Adventure, Sci-Fi",149,USA,R,Anthony Russo,2048359754.0,7964860,8.2
+TT4154756,Avengers: Infinity War,2018,"Action, Adventure, Sci-Fi",149,USA,R,Joe Russo,2048359754.0,7964860,8.2
+TT0078748,Alien,1979,"Horror, Sci-Fi",117,United Kingdom,R,Ridley Scott,108110316.0,7688740,8.2
+TT4154796,Avengers: Endgame,2019,"Action, Adventure, Drama",181,USA,R,Anthony Russo,2797800564.0,7547860,8.2
+TT4154796,Avengers: Endgame,2019,"Action, Adventure, Drama",181,USA,R,Joe Russo,2797800564.0,7547860,8.2
+TT0078788,Apocalypse Now,1979,"Drama, Mystery, War",147,USA,R,Francis Ford Coppola,91968688.0,5912510,8.2
+TT0364569,Oldeuboi,2005,"Action, Drama, Mystery",120,Korea,R,Chan-wook Park,15002116.0,5010820,8.1
+TT0057012,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb,1964,Comedy,95,United Kingdom,PG,Stanley Kubrick,9443876.0,4411150,8.1
+TT0047396,Rear Window,1955,"Mystery, Thriller",112,USA,R,Alfred Hitchcock,37032034.0,4323900,8.1
+TT2380307,Coco,2017,"Animation, Adventure, Family",105,USA,R,Lee Unkrich,807083670.0,3524550,8.1
+TT2380307,Coco,2017,"Animation, Adventure, Family",105,USA,R,Adrian Molina,807083670.0,3524550,8.1
+TT0405094,Das Leben der Anderen,2007,"Drama, Mystery, Thriller",137,Germany,R,Florian Henckel von Donnersmarck,77356942.0,3496420,8.1
+TT4633694,Spider-Man: Into the Spider-Verse,2018,"Animation, Action, Adventure",117,USA,R,Bob Persichetti,375540831.0,3358920,8.1
+TT4633694,Spider-Man: Into the Spider-Verse,2018,"Animation, Action, Adventure",117,USA,R,Peter Ramsey,375540831.0,3358920,8.1
+TT1187043,3 Idiots,2009,"Comedy, Drama",170,India,R,Rajkumar Hirani,60262836.0,3322170,8.1
+TT0119698,Mononoke-hime,2000,"Animation, Adventure, Fantasy",134,Japan,PG,Hayao Miyazaki,169785629.0,3310450,8.0
+TT0087843,Once Upon a Time in America,1984,"Crime, Drama",229,USA,R,Sergio Leone,5472914.0,3023170,8.0
+TT0032553,The Great Dictator,1945,"Comedy, Drama, War",125,USA,R,Charles Chaplin,969879.0,1973810,8.0
+TT0043014,Sunset Blvd.,1951,"Drama, Film-Noir",110,USA,R,Billy Wilder,299645.0,1957890,8.0
+TT0361748,Inglourious Basterds,2009,"Adventure, Drama, War",153,Germany,R,Quentin Tarantino,321455689.0,12299580,8.0
+TT0169547,American Beauty,2000,Drama,122,USA,R,Sam Mendes,356296601.0,10490090,8.0
+TT0112573,Braveheart,1995,"Biography, Drama, History",178,USA,R,Mel Gibson,213216216.0,9416830,7.9
+TT0086190,Star Wars: Episode VI - Return of the Jedi,1983,"Action, Adventure, Fantasy",131,USA,PG,Richard Marquand,475347111.0,9280360,7.9
+TT0105236,Reservoir Dogs,1992,"Crime, Drama, Thriller",99,USA,R,Quentin Tarantino,2889963.0,8965510,7.9
+TT0338013,Eternal Sunshine of the Spotless Mind,2004,"Drama, Romance, Sci-Fi",108,USA,R,Michel Gondry,74036715.0,8898750,7.9
+TT0114709,Toy Story,1996,"Animation, Adventure, Comedy",81,USA,G,John Lasseter,404265438.0,8644610,7.9
+TT0119217,Good Will Hunting,1998,"Drama, Romance",126,USA,R,Gus Van Sant,225933435.0,8373790,7.8
+TT0208092,Snatch,2001,"Comedy, Crime",104,United Kingdom,R,Guy Ritchie,83557872.0,7665890,7.8
+TT0180093,Requiem for a Dream,2000,Drama,102,USA,R,Darren Aronofsky,7390108.0,7482910,7.8
+TT0066921,A Clockwork Orange,1972,"Crime, Drama, Sci-Fi",136,United Kingdom,R,Stanley Kubrick,26903440.0,7403010,7.8
+TT0435761,Toy Story 3,2010,"Animation, Adventure, Comedy",103,USA,G,Lee Unkrich,1066969703.0,7397170,7.8
+TT0086250,Scarface,1984,"Crime, Drama",170,USA,R,Brian De Palma,66023585.0,7213430,7.8
+TT0075314,Taxi Driver,1976,"Crime, Drama",114,USA,R,Martin Scorsese,28441292.0,7032640,7.7
+TT0211915,Le fabuleux destin d'AmÃ©lie Poulain,2002,"Comedy, Romance",122,France,R,Jean-Pierre Jeunet,173924742.0,6904800,7.7
+TT0093058,Full Metal Jacket,1987,"Drama, War",116,United Kingdom,R,Stanley Kubrick,46357676.0,6581750,7.7
+TT0090605,Aliens,1986,"Action, Adventure, Sci-Fi",137,USA,R,James Cameron,131384634.0,6395000,7.7
+TT0062622,2001: A Space Odyssey,1968,"Adventure, Sci-Fi",149,United Kingdom,G,Stanley Kubrick,68989547.0,5878660,7.6
+TT0033467,Citizen Kane,1948,"Drama, Mystery",119,USA,R,Orson Welles,1594107.0,3893220,7.6
+TT8579674,1917,2020,"Drama, War",119,USA,R,Sam Mendes,384857224.0,3628970,7.6
+TT0086879,Amadeus,1985,"Biography, Drama, History",160,USA,R,Milos Forman,52066791.0,3610280,7.6
+TT0052357,Vertigo,1958,"Mystery, Romance, Thriller",128,USA,R,Alfred Hitchcock,7796389.0,3527860,7.5
+TT0053125,North by Northwest,1959,"Adventure, Mystery, Thriller",136,USA,R,Alfred Hitchcock,73446.0,2916280,7.5
+TT2106476,Jagten,2012,Drama,115,Denmark,R,Thomas Vinterberg,15843274.0,2696160,7.5
+TT0056172,Lawrence of Arabia,1963,"Adventure, Biography, Drama",228,United Kingdom,PG,David Lean,45710874.0,2615040,7.5
+TT0070735,The Sting,1974,"Comedy, Crime, Drama",129,USA,PG,George Roy Hill,156000000.0,2362850,7.5
+TT0082096,Das Boot,1982,"Adventure, Drama, Thriller",149,Germany,R,Wolfgang Petersen,11487676.0,2264270,7.5
+TT0059578,Per qualche dollaro in piÃ¹,1965,Western,132,Italy,R,Sergio Leone,15000000.0,2260390,7.4
+TT1832382,Jodaeiye Nader az Simin,2011,Drama,123,Iran,PG,Asghar Farhadi,22926076.0,2141650,7.4
+TT0045152,Singin' in the Rain,1953,"Comedy, Musical, Romance",103,USA,R,Stanley Donen,1864182.0,2131520,7.4
